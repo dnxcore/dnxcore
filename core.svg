@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300">
-<title>dnxcore · Web3 developer</title>
-<defs><linearGradient id="ink" x2="1" y2="1"><stop stop-color="#caff48"/><stop offset="1" stop-color="#49f2ce"/></linearGradient></defs>
+<title>dnxcore · AI agents, Web3 and full-stack development</title>
+<defs><linearGradient id="ink" x2="1" y2="1"><stop stop-color="#ff455b"/><stop offset="1" stop-color="#8B0000"/></linearGradient></defs>
 <rect width="1000" height="300" rx="20" fill="#0b1013"/>
 <g fill="none" stroke="url(#ink)" stroke-width="1.5" transform="translate(773 150) rotate(-24) scale(1 .65)">
 <ellipse rx="90" ry="55" cx="115" transform="rotate(0)"/>
@@ -68,7 +68,7 @@
 <ellipse rx="90" ry="55" cx="115" transform="rotate(348.75)"/>
 <ellipse rx="90" ry="55" cx="115" transform="rotate(354.375)"/>
 </g>
-<g font-family="monospace" font-size="19" letter-spacing="3" fill="#cbff52">
-<path d="M52 43h14v14H52z"/><text x="82" y="57">WEB3 DEVELOPER</text>
-<text x="44" y="187" font-family="Arial, sans-serif" font-weight="bold" font-size="126" letter-spacing="-8" fill="#f4f6ee">dnxcore<tspan fill="#cbff52">.</tspan></text>
+<g font-family="monospace" font-size="19" letter-spacing="3" fill="#ff5366">
+<path d="M52 43h14v14H52z"/><text x="82" y="57">AI AGENTS  /  WEB3  /  FULL STACK</text>
+<text x="44" y="187" font-family="Arial, sans-serif" font-weight="bold" font-size="126" letter-spacing="-8" fill="#f4f6ee">dnxcore<tspan fill="#ff5366">.</tspan></text>
 <text x="52" y="251" fill="#b2bfc5">HACKATHONS / FIRST SEASON</text></g></svg>
